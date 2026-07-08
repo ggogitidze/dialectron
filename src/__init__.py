@@ -1,0 +1,2 @@
+"""CMS dielectron resonance analysis."""
+

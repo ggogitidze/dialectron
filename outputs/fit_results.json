@@ -1,0 +1,38 @@
+{
+  "dataset": {
+    "total_rows": 100000,
+    "analysis_rows": 100000,
+    "dropped_rows_missing_required": 0,
+    "missing_provided_mass_rows": 85,
+    "opposite_sign_rows": 57053,
+    "same_sign_rows": 42947
+  },
+  "mass_validation": {
+    "compared_rows": 99915,
+    "max_abs_deviation": 0.10332480353092466,
+    "mean_abs_deviation": 0.0006156882167907841,
+    "rms_deviation": 0.0023956935120476894
+  },
+  "z_fit": {
+    "fit_range": [
+      70.0,
+      110.0
+    ],
+    "histogram_bins": 100,
+    "event_count": 8495,
+    "fitted_non_empty_bin_count": 100,
+    "mass": 90.70472780719064,
+    "mass_uncertainty": 0.06399183700333681,
+    "natural_width": 2.3229512486348263,
+    "natural_width_uncertainty": 0.6067434355855649,
+    "detector_resolution_sigma": 2.5538574493805397,
+    "detector_resolution_sigma_uncertainty": 0.20673188205382695,
+    "chi2": 174.8420002654263,
+    "ndf": 94,
+    "chi2_ndf": 1.8600212794194286
+  },
+  "references": {
+    "z_mass_reference": 91.188,
+    "z_natural_width_reference": 2.4952
+  }
+}
