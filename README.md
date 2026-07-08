@@ -88,15 +88,16 @@ The first checkpoint is to verify that the invariant mass reconstructed from the
 - Max |dM| between recomputed and provided mass: `0.1033 GeV`
 - RMS(dM): `0.0024 GeV`
 
-**Validation figure placeholder**  
-[Insert figure here: `figures/computed_vs_provided_mass.png`]
+<img width="1468" height="1449" alt="computed_vs_provided_mass" src="https://github.com/user-attachments/assets/05cbf05a-0550-4411-a927-99c9359424b6" />
+
+
 
 ### 2. Reconstruct The Full Dielectron Mass Spectrum
 
 With the kinematics validated, the next step is to histogram the recomputed dielectron mass across the full analysis range. On log-scaled axes, the spectrum reveals the expected resonance structure, from the low-mass charmonium and bottomonium states up to the Z boson.
 
-**Full spectrum figure placeholder**  
-[Insert figure here: `figures/mass_spectrum_full.png`]
+<img width="1749" height="999" alt="mass_spectrum_full" src="https://github.com/user-attachments/assets/4dc34d1c-b8c7-47ff-9109-c9c5d99faa5a" />
+
 
 ### 3. Check The Charge Signature
 
@@ -105,15 +106,17 @@ A basic physics sanity check is to separate opposite-sign and same-sign electron
 - Opposite-sign pairs: `57,053`
 - Same-sign pairs: `42,947`
 
-**Charge-split control figure placeholder**  
-[Insert figure here: `figures/opposite_vs_same_sign.png`]
+<img width="1749" height="1298" alt="opposite_vs_same_sign" src="https://github.com/user-attachments/assets/2b4e1cf7-20eb-42d7-8d90-f5baad934582" />
+
+
 
 ### 4. Zoom Into The Low-Mass Resonance Region
 
 After the global spectrum is established, the analysis zooms into the `2-12 GeV` window to show the J/psi, psi(2S), and Upsilon resonances more clearly. This view complements the full spectrum by making the narrow low-mass structure easy to inspect.
 
-**Low-mass resonance figure placeholder**  
-[Insert figure here: `figures/jpsi_upsilon_region.png`]
+<img width="1551" height="936" alt="jpsi_upsilon_region" src="https://github.com/user-attachments/assets/f577c7bd-42ee-405d-a4e9-578e11b2b0c5" />
+
+
 
 ### 5. Fit The Z Peak
 
@@ -125,15 +128,17 @@ The final statistical deliverable is a fit to the opposite-sign Z region using a
 - Goodness of fit: `chi2/ndf = 174.84 / 94 = 1.860`
 - Non-empty bins used in fit: `100`
 
-**Z-peak fit figure placeholder**  
-[Insert figure here: `figures/z_peak_fit.png`]
+<img width="1599" height="1298" alt="z_peak_fit" src="https://github.com/user-attachments/assets/44ae12ef-430d-4692-a7f5-eeb2faf97e50" />
+
+
 
 ### 6. Inspect The Single-Electron Kinematics
 
 As a final cross-check, the pipeline also summarizes the reconstructed single-electron kinematics through the `pt`, `eta`, and `phi` distributions.
 
-**Electron kinematics figure placeholder**  
-[Insert figure here: `figures/kinematics.png`]
+<img width="2649" height="699" alt="kinematics" src="https://github.com/user-attachments/assets/f50feb63-55d9-4e8e-ae30-4b491d538f48" />
+
+
 
 <!-- RESULTS_END -->
 
